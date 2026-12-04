@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>花苑社区邻里购 · 阳江特产</title>
+<title>邻里购 · 阳江特产</title>
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/logo-tree.png">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
@@ -1993,7 +1993,7 @@ img.ai-bg{background-color:#F2EADF!important;background-position:center!importan
 .help-form-tip{margin:9px 0 0;font-size:9.5px;line-height:1.6;color:#98A292}
 .help-form-tip b{color:#2F7D4F}
 
-/* ===== 花苑积分 ===== */
+/* ===== 积分 ===== */
 .mine-points-panel{padding:15px 15px 13px!important;border:0!important;background:linear-gradient(135deg,#153F2A,#2F7D4F 58%,#4C8D4D)!important;color:#fff;box-shadow:0 10px 22px rgba(27,75,46,.18)!important;overflow:hidden;position:relative;cursor:pointer}
 .mine-points-panel::after{content:"";position:absolute;right:-38px;top:-48px;width:140px;height:140px;border-radius:50%;background:rgba(255,241,188,.18)}
 .mine-points-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;position:relative;z-index:1}
@@ -2172,10 +2172,10 @@ img.ai-bg{background-color:#F2EADF!important;background-position:center!importan
 </style>
 </head>
 <body>
-<div class="stage-top">花苑社区邻里购 · 阳西湛味工会专场</div>
+<div class="stage-top">邻里购 · 阳西湛味工会专场</div>
 <aside class="stage-note">
   <div class="stage-kicker">移动端交互原型</div>
-  <h1 class="stage-title">花苑社区邻里购<span>HUAYUAN NEIGHBORHOOD · YANGXI</span></h1>
+  <h1 class="stage-title">邻里购<span>HUAYUAN NEIGHBORHOOD · YANGXI</span></h1>
   <div class="stage-rule"></div>
   <ul class="stage-list">
     <li>阳西湛味工会目录 · 64 件商品</li>
@@ -2389,7 +2389,7 @@ const REVIEW_POOL = [
   { user:'阳西阿明', stars:5, text:'发货快，包装扎实，收到没有破损。', spec:'默认规格' },
   { user:'织篢阿姐', stars:5, text:'分量和目录上写的一致，日期也新鲜。', spec:'默认规格' },
   { user:'沙扒海风', stars:5, text:'工会价确实比零售划算，吃完会回购。', spec:'默认规格' },
-  { user:'花苑小陈', stars:4, text:'给家里老人买的，说味道正，产地的东西放心。', spec:'默认规格' },
+  { user:'小陈', stars:4, text:'给家里老人买的，说味道正，产地的东西放心。', spec:'默认规格' },
   { user:'中山街坊', stars:5, text:'社区拼单很方便，不用自己跑市场。', spec:'默认规格' },
   { user:'阳西小厨', stars:5, text:'第一次买这个牌子，比预期好，已推荐给邻居。', spec:'默认规格' }
 ];
@@ -2415,11 +2415,11 @@ const SERVICE_ITEMS = [
 const HELP_TYPES = ['生活帮忙', '陪诊陪聊', '家电维修', '代接代送', '社区服务'];
 const HELP_POINT_OPTIONS = [15, 20, 25, 30, 35, 40, 50];
 const HELP_SEED = [
-  { id:'h1', title:'帮陈婆婆把两袋米搬上五楼', type:'生活帮忙', desc:'陈婆婆一个人住，米和油到了楼下，想请邻居顺路帮忙搬上楼，送到 3 栋 502。', area:'花苑社区 3 栋', time:'今天 18:00 前', points:25, quota:3, claimed:1, joined:false, done:false, verified:false },
-  { id:'h2', title:'陪李伯去社区医院取降压药', type:'陪诊陪聊', desc:'李伯腿脚不太方便，想找一位邻居陪同去社区医院取药，来回大约 40 分钟。', area:'花苑社区 5 栋', time:'明天 09:30', points:35, quota:2, claimed:1, joined:false, done:false, verified:false },
-  { id:'h3', title:'帮独居阿姨修一下厨房水龙头', type:'家电维修', desc:'厨房水龙头一直滴水，想请会修水管的邻居帮忙看看，配件可以一起去楼下五金店买。', area:'花苑社区 7 栋', time:'本周三下午', points:50, quota:1, claimed:0, joined:false, done:false, verified:false },
-  { id:'h4', title:'放学时段帮接小朋友到社区驿站', type:'代接代送', desc:'双职工家庭，周一到周五 16:45 从花苑小学接到社区驿站，路上约 10 分钟，需拍照确认。', area:'花苑小学 → 社区驿站', time:'周一至周五 16:45', points:30, quota:5, claimed:3, joined:false, done:false, verified:false },
-  { id:'h5', title:'给社区花园的绿植浇一次水', type:'社区服务', desc:'花园角落的几盆绿植这两天有点蔫，想请邻居帮忙浇透水，工具放在驿站门口。', area:'花苑社区花园', time:'今天任意时段', points:15, quota:4, claimed:2, joined:false, done:false, verified:false }
+  { id:'h1', title:'帮陈婆婆把两袋米搬上五楼', type:'生活帮忙', desc:'陈婆婆一个人住，米和油到了楼下，想请邻居顺路帮忙搬上楼，送到 3 栋 502。', area:' 3 栋', time:'今天 18:00 前', points:25, quota:3, claimed:1, joined:false, done:false, verified:false },
+  { id:'h2', title:'陪李伯去社区医院取降压药', type:'陪诊陪聊', desc:'李伯腿脚不太方便，想找一位邻居陪同去社区医院取药，来回大约 40 分钟。', area:' 5 栋', time:'明天 09:30', points:35, quota:2, claimed:1, joined:false, done:false, verified:false },
+  { id:'h3', title:'帮独居阿姨修一下厨房水龙头', type:'家电维修', desc:'厨房水龙头一直滴水，想请会修水管的邻居帮忙看看，配件可以一起去楼下五金店买。', area:' 7 栋', time:'本周三下午', points:50, quota:1, claimed:0, joined:false, done:false, verified:false },
+  { id:'h4', title:'放学时段帮接小朋友到社区驿站', type:'代接代送', desc:'双职工家庭，周一到周五 16:45 从小学接到社区驿站，路上约 10 分钟，需拍照确认。', area:'小学 → 社区驿站', time:'周一至周五 16:45', points:30, quota:5, claimed:3, joined:false, done:false, verified:false },
+  { id:'h5', title:'给社区花园的绿植浇一次水', type:'社区服务', desc:'花园角落的几盆绿植这两天有点蔫，想请邻居帮忙浇透水，工具放在驿站门口。', area:'花园', time:'今天任意时段', points:15, quota:4, claimed:2, joined:false, done:false, verified:false }
 ];
 const POINTS_GOODS = [
   { pid:'p46', cost:80, tag:'厨房常备' },
@@ -2432,7 +2432,7 @@ const RECIPES = [
   { id:'r1', dish:'鱿鱼干炒饭', name:'阳江鱿鱼干炒饭', cover:'assets/recipe-squid.jpg', source:'抖音 · 阳江味道', plays:'12.8w', length:'03:20', product:'p16', side:'p11',
     intro:'鱿鱼干提前泡软，撕成细条，和隔夜米饭一起大火快炒，锅气里带着海风的鲜。',
     steps:['鱿鱼干温水泡 20 分钟，撕成细条；米饭提前打散。','热锅下油，先炒鱿鱼条和虾干，炒出香味。','下米饭大火翻炒，沿锅边淋一圈生抽。','加葱花、少许胡椒，翻匀后出锅。'] },
-  { id:'r2', dish:'蚝油生菜', name:'蚝油生菜', cover:'assets/recipe-oyster.jpg', source:'小红书 · 花苑小厨房', plays:'8.6w', length:'02:45', product:'p42', side:'p46',
+  { id:'r2', dish:'蚝油生菜', name:'蚝油生菜', cover:'assets/recipe-oyster.jpg', source:'小红书 · 小厨房', plays:'8.6w', length:'02:45', product:'p42', side:'p46',
     intro:'生菜焯水十秒就捞，蚝油汁趁热淋上去，脆、亮、鲜，五分钟就能上桌。',
     steps:['生菜洗净，锅中水开后加一点盐和油。','生菜下锅焯 10 秒，捞出沥干摆盘。','蚝油、生抽、糖和少许水淀粉调成汁。','蒜末爆香，倒汁煮稠，趁热淋在生菜上。'] },
   { id:'r3', dish:'瑶柱蒸水蛋', name:'瑶柱蒸水蛋', cover:'assets/recipe-scallop.jpg', source:'抖音 · 阳江海味铺', plays:'6.2w', length:'04:10', product:'p14', side:'p17',
@@ -2448,9 +2448,9 @@ const DEFAULT_STATE = {
   orders: [],
   user: {
     nick:'微信用户ISQYUX', name:'', gender:'未知', birth:'',
-    phone:'15625397981', level:'花苑邻里会员',
+    phone:'15625397981', level:'邻里会员',
     avatar:'default',
-    address:{ name:'陈先生', phone:'15625397981', region:'广东省 阳江市 江城区', detail:'花苑社区 邻里路 88 号 3 栋 502' }
+    address:{ name:'陈先生', phone:'15625397981', region:'广东省 阳江市 江城区', detail:' 邻里路 88 号 3 栋 502' }
   },
   balance: 0,
   ledger: [],
@@ -2949,9 +2949,9 @@ VIEWS.home = () => {
   <div class="home-page clean-home home-v3">
     <header class="clean-head home-v3-head">
       <div class="clean-brand home-v3-brand">
-        <span class="home-logo"><img src="assets/logo-tree.png" alt="花苑社区邻里购"></span>
+        <span class="home-logo"><img src="assets/logo-tree.png" alt="邻里购"></span>
         <div class="clean-brand-text">
-          <span class="clean-brand-name home-brand-name">花苑社区邻里购</span>
+          <span class="clean-brand-name home-brand-name">邻里购</span>
           <span class="clean-brand-sub home-brand-sub">- 阳江特产 · 品质生活</span>
         </div>
       </div>
@@ -3050,8 +3050,8 @@ VIEWS.home = () => {
       </div>
     </section>
 
-    <section class="home-poster" data-act="goCat" data-cat="全部" role="button" tabindex="0" aria-label="花苑社区阳江特产">
-      <img src="assets/home-poster.png" alt="花苑社区阳江特产 · 社区邻里购" loading="lazy">
+    <section class="home-poster" data-act="goCat" data-cat="全部" role="button" tabindex="0" aria-label="阳江特产">
+      <img src="assets/home-poster.png" alt="阳江特产 · 社区邻里购" loading="lazy">
     </section>
   </div>`;
 };
@@ -3350,7 +3350,7 @@ VIEWS.mine = () => {
     <section class="panel mine-points-panel" data-act="go" data-view="pointsMall" role="button" tabindex="0">
       <div class="mine-points-head">
         <div>
-          <p class="mine-points-kicker">花苑积分</p>
+          <p class="mine-points-kicker">积分</p>
           <p class="mine-points-num"><b>${state.points || 0}</b><span>积分</span></p>
         </div>
         <span class="mine-points-link">去兑换 ${icon('chev')}</span>
@@ -3449,7 +3449,7 @@ function helpFormHTML(){
         </div>
         <div class="help-photo-grid" id="helpPhotoPreview">${helpPhotoGridHTML()}</div>
       </div>
-      <p class="help-form-tip"><b>流程：</b>提交求助 → 后台核实 → 任务池领取 → 完成并经后台核实 → 积分发放到「我的-花苑积分」。</p>
+      <p class="help-form-tip"><b>流程：</b>提交求助 → 后台核实 → 任务池领取 → 完成并经后台核实 → 积分发放到「我的-积分」。</p>
     </div>
     <div class="sheet-foot"><button class="sheet-btn" data-act="submitHelp">提交求助，等待核实</button></div>
   </div>`);
@@ -3460,7 +3460,7 @@ function approveHelpPost(id){
   p.status = 'approved';
   p.taskId = 'ht' + Date.now();
   state.helpTasks.unshift({
-    id:p.taskId, title:p.title, type:p.type, desc:p.desc, area:p.area || '花苑社区', time:p.time || '时间待沟通',
+    id:p.taskId, title:p.title, type:p.type, desc:p.desc, area:p.area || '', time:p.time || '时间待沟通',
     points:p.points, quota:p.quota, claimed:0, joined:false, done:false, verified:false, postId:p.id
   });
   saveState();
@@ -3475,7 +3475,7 @@ function awardHelpTask(id){
   state.pointsLog.unshift({ label:'邻里帮 · ' + t.title, delta:t.points, date:orderTime(Date.now()).slice(0, 10) });
   saveState();
   if(currentView === 'help' || currentView === 'mine' || currentView === 'pointsMall') softRender();
-  toast(`积分已到账 +${t.points}，可去「花苑积分」兑换`);
+  toast(`积分已到账 +${t.points}，可去「积分」兑换`);
 }
 function resumeHelpJobs(){
   state.helpPosts.filter(p => p.status === 'pending').forEach(p => {
@@ -3508,7 +3508,7 @@ VIEWS.help = (params = {}) => {
     body = list.length ? list.map(helpCardHTML).join('') : `<div class="help-empty">
       <span class="help-empty-ic">${icon('handshake')}</span>
       <h3>${tab === 'joined' ? '还没有领取任务' : '任务池暂时空了'}</h3>
-      <p>${tab === 'joined' ? '去「可领取」看看邻居的求助，完成后积分会进入花苑积分。' : '发布一条求助，或稍后回来看看。'}</p>
+      <p>${tab === 'joined' ? '去「可领取」看看邻居的求助，完成后积分会进入积分。' : '发布一条求助，或稍后回来看看。'}</p>
     </div>`;
   }
   return `<div class="help-page">
@@ -3541,7 +3541,7 @@ VIEWS.pointsMall = () => {
   const logs = (state.pointsLog || []).slice(0, 5);
   const orders = state.pointsOrders || [];
   return `<div class="points-page">
-    ${topNav('花苑积分')}
+    ${topNav('积分')}
     <section class="points-hero">
       <p class="points-hero-kicker">HUAYUAN COMMUNITY POINTS</p>
       <p class="points-hero-num"><b>${state.points || 0}</b><span>可用积分</span></p>
@@ -3585,7 +3585,7 @@ VIEWS.recipes = () => {
         <div class="slot-shell" id="slotShell">
           <div class="slot-label"><span>今日菜谱</span><i><b></b><b></b><b></b></i></div>
           <div class="slot-window" id="slotWindow"><span class="slot-dish" id="slotDish">${esc(picked.dish)}</span></div>
-          <div class="slot-foot"><span>花苑邻里食堂 · 随机一道</span><button class="slot-go" id="slotGo" data-act="openRecipe" data-id="${picked.id}">去学做${icon('chev')}</button></div>
+          <div class="slot-foot"><span>邻里食堂 · 随机一道</span><button class="slot-go" id="slotGo" data-act="openRecipe" data-id="${picked.id}">去学做${icon('chev')}</button></div>
         </div>
         <button class="slot-lever" id="slotLever" data-act="spinRecipe" aria-label="拉下拉杆抽菜">
           <span class="lever-track"></span><span class="lever-base"></span><span class="lever-arm"><i class="lever-knob"></i></span>
@@ -3724,8 +3724,8 @@ VIEWS.bind = () => `
       ${capsuleHTML()}
     </div>
     <div class="bind-body">
-      <span class="bind-logo"><img src="assets/logo-tree.png" alt="花苑社区邻里购"></span>
-      <p class="bind-name">花苑社区邻里购</p>
+      <span class="bind-logo"><img src="assets/logo-tree.png" alt="邻里购"></span>
+      <p class="bind-name">邻里购</p>
       <div class="bind-actions">
         <button class="bind-btn" data-act="bindAuto">一键授权绑定</button>
         <button class="bind-btn bind-btn--ghost" data-act="bindManual">手动绑定</button>
@@ -4053,7 +4053,7 @@ const ACTIONS = {
       type:$('#helpType') ? $('#helpType').value : '生活帮忙',
       points:$('#helpPoints') ? Number($('#helpPoints').value) : 25,
       quota:$('#helpQuota') ? Number($('#helpQuota').value) : 3,
-      area:$('#helpArea') ? ($('#helpArea').value.trim() || '花苑社区') : '花苑社区',
+      area:$('#helpArea') ? ($('#helpArea').value.trim() || '') : '',
       time:$('#helpTime') ? ($('#helpTime').value.trim() || '时间可协商') : '时间可协商',
       photos:helpUploads.length, status:'pending', createdAt:Date.now(), taskId:null
     };
